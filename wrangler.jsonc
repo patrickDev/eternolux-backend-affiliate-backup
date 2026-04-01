@@ -1,0 +1,53 @@
+{
+  "name": "eternolux-backend",
+  "main": "src/index.ts",
+  "compatibility_date": "2026-02-05",
+  "compatibility_flags": ["nodejs_compat"],
+  "workers_dev": true,
+
+  "vars": {
+    "NODE_ENV": "development",
+    "TURSO_DATABASE_URL": "libsql://eternolux-dev-nypahe.aws-us-east-2.turso.io",
+    "CORS_ORIGIN": "http://localhost:3000",
+    "NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY": "pk_test_ZmluZXItY295b3RlLTc1LmNsZXJrLmFjY291bnRzLmRldiQ",
+    "NEXT_PUBLIC_CLERK_SIGN_IN_URL": "/sign-in"
+  },
+
+  "env": {
+    "dev": {
+      "name": "eternolux-backend-dev",
+      "routes": ["api-wwd.eternolux.com/*"],
+      "vars": {
+        "NODE_ENV": "development",
+        "TURSO_DATABASE_URL": "libsql://eternolux-dev-nypahe.aws-us-east-2.turso.io",
+        "CORS_ORIGIN": "https://wwd.eternolux.com",
+        "NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY": "pk_test_ZmluZXItY295b3RlLTc1LmNsZXJrLmFjY291bnRzLmRldiQ",
+        "NEXT_PUBLIC_CLERK_SIGN_IN_URL": "/sign-in"
+      }
+    },
+
+    "staging": {
+      "name": "eternolux-backend-staging",
+      "routes": ["api-wws.eternolux.com/*"],
+      "vars": {
+        "NODE_ENV": "staging",
+        "TURSO_DATABASE_URL": "libsql://eternolux-staging-nypahe.aws-us-east-2.turso.io",
+        "CORS_ORIGIN": "https://wws.eternolux.com",
+        "NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY": "pk_test_ZmluZXItY295b3RlLTc1LmNsZXJrLmFjY291bnRzLmRldiQ",
+        "NEXT_PUBLIC_CLERK_SIGN_IN_URL": "/sign-in"
+      }
+    },
+
+    "prod": {
+      "name": "eternolux-backend-prod",
+      "routes": ["api.eternolux.com/*"],
+      "vars": {
+        "NODE_ENV": "production",
+        "TURSO_DATABASE_URL": "libsql://eternolux-prod-nypahe.aws-us-east-2.turso.io",
+        "CORS_ORIGIN": "https://eternolux.com,https://www.eternolux.com",
+        "NEXT_PUBLIC_CLERK_PUBLISHABLE_KEY": "pk_live_Y2xlcmsuZXRlcm5vbHV4LmNvbSQ",
+        "NEXT_PUBLIC_CLERK_SIGN_IN_URL": "/sign-in"
+      }
+    }
+  }
+}

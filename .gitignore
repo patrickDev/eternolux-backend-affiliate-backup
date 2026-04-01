@@ -1,0 +1,46 @@
+# ── Dependencies ─────────────────────────────────────────────────────────────
+node_modules/
+client/node_modules/
+server/node_modules/
+
+# ── Build outputs ─────────────────────────────────────────────────────────────
+build/
+dist/
+out/
+client/dist/
+server/dist/
+.next/
+client/.next/
+.open-next/
+
+# ── Cloudflare / Wrangler ─────────────────────────────────────────────────────
+.wrangler/
+.dev.vars
+
+# ── Environment variables ─────────────────────────────────────────────────────
+# Note: .env.development contains actual secrets and should NOT be committed
+# .env.production and .env.staging only contain placeholders and can be committed
+.env
+.env.local
+.env.*.local
+.env.development
+.env.development.local
+.env.test.local
+.env.production.local
+client/.env/
+server/.env/
+
+# ── Logs ─────────────────────────────────────────────────────────────────────
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+
+# ── OS & editor ───────────────────────────────────────────────────────────────
+.DS_Store
+.vscode/
+.idea/
+*.swp
+
+# ── Misc ─────────────────────────────────────────────────────────────────────
+.cache/
